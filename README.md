@@ -6,7 +6,9 @@
 
 - [まいにちクエスト](privacy-mainichi-quest.md)
 - [こえぬり](koenuri/privacy-policy.html)
+- [SYNAPSE.](synapse/privacy-policy.html)
 
 ## サポート
 
 - [こえぬり](koenuri/support.html)
+- [SYNAPSE.](synapse/support.html)
