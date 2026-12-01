@@ -9,6 +9,7 @@
 - [SYNAPSE.](synapse/privacy-policy.html)
 - [SHIFT.](shift/privacy-policy.html)
 - [GRAVITY.](gravity/privacy-policy.html)
+- [PULSE.](pulse/privacy-policy.html)
 
 ## サポート
 
@@ -16,3 +17,4 @@
 - [SYNAPSE.](synapse/support.html)
 - [SHIFT.](shift/support.html)
 - [GRAVITY.](gravity/support.html)
+- [PULSE.](pulse/support.html)
