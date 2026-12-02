@@ -10,6 +10,7 @@
 - [SHIFT.](shift/privacy-policy.html)
 - [GRAVITY.](gravity/privacy-policy.html)
 - [PULSE.](pulse/privacy-policy.html)
+- [JELLOOP.](jelloop/privacy-policy.html)
 
 ## サポート
 
@@ -18,3 +19,4 @@
 - [SHIFT.](shift/support.html)
 - [GRAVITY.](gravity/support.html)
 - [PULSE.](pulse/support.html)
+- [JELLOOP.](jelloop/support.html)
